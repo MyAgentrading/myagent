@@ -1,0 +1,17 @@
+node_modules/
+cache/
+artifacts/
+typechain-types/
+
+.env
+.env.local
+.env.*.local
+
+coverage/
+coverage.json
+
+*.log
+npm-debug.log*
+
+.DS_Store
+Thumbs.db
